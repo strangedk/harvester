@@ -1,0 +1,31 @@
+---
+description: PixiJS skills live in project and global Cursor dirs; ask before updating and sync both locations.
+alwaysApply: true
+---
+
+# PixiJS skills sync
+
+This project uses official PixiJS v8 agent skills in two places:
+
+- Project: `.cursor/skills/`
+- Global: `~/.cursor/skills/` (Windows: `%USERPROFILE%\.cursor\skills\`)
+
+## Before updating skills
+
+When the user asks to install, update, or refresh PixiJS skills, **ask first** whether to update:
+
+1. Project skills only (`.cursor/skills/`)
+2. Global skills only (`~/.cursor/skills/`)
+3. Both (default recommendation when the user does not specify)
+
+Do not update one location without confirming scope, unless the user explicitly limits the update to one location.
+
+## How to update
+
+Source: https://github.com/pixijs/pixijs-skills
+
+Preferred: `npx skills add https://github.com/pixijs/pixijs-skills` (requires Node.js 20+).
+
+Fallback: clone the repo and copy `skills/*` into the chosen destination(s).
+
+After updating, verify the same skill folders exist in every location the user approved.

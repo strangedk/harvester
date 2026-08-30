@@ -1,0 +1,50 @@
+{
+"frames": {
+	"grass-0.png": {
+		"frame": {"x":0, "y":198, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-1.png": {
+		"frame": {"x":129, "y":132, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-2.png": {
+		"frame": {"x":129, "y":66, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-3.png": {
+		"frame": {"x":129, "y":0, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-4.png": {
+		"frame": {"x":129, "y":198, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-5.png": {
+		"frame": {"x":0, "y":132, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-6.png": {
+		"frame": {"x":0, "y":66, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	},
+	"grass-7.png": {
+		"frame": {"x":0, "y":0, "w":128, "h":65},
+		"spriteSourceSize": {"x":0,"y":63,"w":128,"h":128},
+		"sourceSize": {"w":128,"h":128}
+	}
+
+},
+"meta": {
+	"image": "grass.png",
+	"size": {"w": 258, "h": 264},
+	"scale": "1"
+}
+}

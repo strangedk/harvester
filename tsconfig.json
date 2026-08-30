@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@controller/*": ["src/controller/*"],
+      "@model/*": ["src/model/*"],
+      "@view/*": ["src/view/*"],
+      "@event/*": ["src/event/*"],
+      "@utils/*": ["src/utils/*"],
+      "@enum/*": ["src/enum/*"],
+      "@dto/*": ["src/dto/*"],
+       "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"]
+}

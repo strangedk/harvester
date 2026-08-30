@@ -1,0 +1,50 @@
+{
+"frames": {
+	"garbage_E.png": {
+		"frame": {"x":34, "y":68, "w":33, "h":29},
+		"spriteSourceSize": {"x":0,"y":0,"w":33,"h":29},
+		"sourceSize": {"w":33,"h":29}
+	},
+	"garbage_N.png": {
+		"frame": {"x":68, "y":65, "w":19, "h":27},
+		"spriteSourceSize": {"x":0,"y":0,"w":19,"h":27},
+		"sourceSize": {"w":19,"h":27}
+	},
+	"garbage_NE.png": {
+		"frame": {"x":36, "y":33, "w":35, "h":31},
+		"spriteSourceSize": {"x":0,"y":0,"w":35,"h":31},
+		"sourceSize": {"w":35,"h":31}
+	},
+	"garbage_NW.png": {
+		"frame": {"x":36, "y":0, "w":35, "h":32},
+		"spriteSourceSize": {"x":0,"y":0,"w":35,"h":32},
+		"sourceSize": {"w":35,"h":32}
+	},
+	"garbage_S.png": {
+		"frame": {"x":72, "y":0, "w":19, "h":30},
+		"spriteSourceSize": {"x":0,"y":0,"w":19,"h":30},
+		"sourceSize": {"w":19,"h":30}
+	},
+	"garbage_SE.png": {
+		"frame": {"x":0, "y":0, "w":35, "h":33},
+		"spriteSourceSize": {"x":0,"y":0,"w":35,"h":33},
+		"sourceSize": {"w":35,"h":33}
+	},
+	"garbage_SW.png": {
+		"frame": {"x":0, "y":34, "w":35, "h":33},
+		"spriteSourceSize": {"x":0,"y":0,"w":35,"h":33},
+		"sourceSize": {"w":35,"h":33}
+	},
+	"garbage_W.png": {
+		"frame": {"x":0, "y":68, "w":33, "h":29},
+		"spriteSourceSize": {"x":0,"y":0,"w":33,"h":29},
+		"sourceSize": {"w":33,"h":29}
+	}
+
+},
+"meta": {
+	"image": "garbage.png",
+	"size": {"w": 92, "h": 98},
+	"scale": "1"
+}
+}
